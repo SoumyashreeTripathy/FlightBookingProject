@@ -60,18 +60,12 @@ public class HomePages {
 //        js.executeScript("window.scrollBy(450,490)", "");
         driver.findElement(By.xpath("//div[@aria-label='Wed Aug 27 2025']")).click();
         Thread.sleep(2000);
-//        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(6000));
-//        WebElement dateElement = wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//div[@aria-label='Wed Aug 27 2025']")));
-//        dateElement.click();
 
     }
 
     public void selectReturnDate() throws InterruptedException {
         driver.findElement(By.xpath("//div[@aria-label='Sat Aug 30 2025']")).click();
         Thread.sleep(2000);
-//        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(6000));
-//        WebElement dateElement = wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//div[@aria-label='Wed Aug 27 2025']")));
-//        dateElement.click();
 
     }
 
