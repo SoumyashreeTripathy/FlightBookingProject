@@ -1,0 +1,30 @@
+Project : End to End automation for a flight booking project : reference : "Make my trip" website
+Test Scenarios :
+SC:1 :- Launch the browser , maximise it
+SC:2 :- One pop-up will appear so dynamically close it
+SC:3 :- Select the radio button for Round trip
+SC:4 :- Enter From-city dynamically & it should show the suggestion box and pick the location
+SC:5 :- Enter To-city dynamically & it should show the suggestion box and pick the location
+SC:6 :- Select Departure Date
+SC:7 :- Select Return Date
+SC:8 :- Clickable Search button
+
+
+Pre-requisites :
+1- Create Maven Project
+2- Add dependencies for Selenium & TestNG (src/test/java/com/BookFlight/pom)
+3- Add 2 package one for Selenium & another for TestNG execution (src/test/java/com/BookFlight/TestCases)
+
+com.BookFlight.pom : Selenium script
+
+1- Create one class called HomePages
+2- Create one local variable called driver through WebDriver interface.
+3- Launch the driver
+4- Declare all the locator variable at time with path
+5- Give action to all the locator variable
+
+com.BookFlight.TestCases
+
+1- Create class called TestCases
+2- Use  @BeforeTest &  @AfterTest annotation to lunch ,maximise and close the chrome browser
+3- In the @Test annotation initialize all the methods which is declared in our HomePages.java
